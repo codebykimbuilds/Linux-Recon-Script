@@ -12,6 +12,7 @@ echo "=================================="
 # User information
 echo ""
 echo "--- User Information ---"
+
 echo "Current user:"
 echo $USER
 
@@ -24,22 +25,46 @@ w
 # System information
 echo ""
 echo "--- System Information ---"
+
+echo "Kernel:"
 uname -a
+
+echo "System uptime:"
 uptime
+
+echo "Sudo version:"
 sudo -V | grep "Sudo ver"
 
 # Hardware information
 echo ""
 echo "--- Hardware Information ---"
-lscpu
-free -h
-df
+
+echo "CPU:"
+lscpu | grep "Model name"
+
+echo "Architecture:"
+lscpu | grep "^Architecture:"
+
+echo "Number of CPUs:"
+lscpu | grep "^CPU(s):"
+
+echo "Memory:"
+free -h | grep "Mem:"
+
+echo "Disk space:"
+df -h | grep "^/dev/"
 
 # Network information
 echo ""
 echo "--- Network Information ---"
-ip addr
-ip route
+
+echo "IPv4 addresses:"
+ip addr | grep "inet "
+
+echo "Default gateway:"
+ip route | grep "^default"
+
+echo "Loopback test:"
 ping -c 3 127.0.0.1
 
 echo ""
