@@ -1,0 +1,80 @@
+# Linux RECON Script
+
+A Bash scripting project developed as part of the
+**Applied Script course at Frans Schartaus Handelsinstitut**.
+
+## Overview
+
+This project automates system information gathering
+in Linux environments. The goal is to develop a
+better understanding of reconnaissance, Linux
+commands and cybersecurity automation.
+
+## Features
+
+- User account information
+- Operating system and kernel information
+- System uptime
+- CPU and memory information
+- Disk space usage
+- Network connectivity
+- DNS and domain information
+
+## Requirements
+
+- Linux
+- Bash
+- Standard Linux command-line tools
+- dig and whois
+
+## Usage
+
+Make the script executable:
+
+```bash
+chmod +x script.sh
+```
+
+Run the script:
+
+```bash
+./script.sh
+```
+
+Save the output to a text file:
+
+```bash
+./script.sh > data.txt
+```
+
+## Project Structure
+
+- `script.sh` - Main Bash script
+- `README.md` - Project documentation
+
+## Learning Objectives
+
+- Linux command-line tools
+- Bash scripting
+- Information gathering
+- Output filtering
+- File permissions
+- Cybersecurity automation
+- Git and version control
+
+## Test Environment
+
+- Kali Linux
+- VirtualBox
+
+## Disclaimer
+
+This project is intended for educational purposes
+and authorized lab environments only.
+
+## Author
+
+Kim Källström
+
+Cyber Security Specialist Student
+Frans Schartaus Handelsinstitut
