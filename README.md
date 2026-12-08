@@ -72,6 +72,23 @@ Save the output to a text file:
 This project is intended for educational purposes
 and authorized lab environments only.
 
+## Script Output
+
+The following screenshots demonstrate a successful
+execution of the RECON script in a Kali Linux VM.
+
+### User and System Information
+
+![User and System Information](screenshots/user-system-info.png)
+
+### Hardware Information
+
+![Hardware Information](screenshots/hardware-info.png)
+
+### Network Information
+
+![Network Information](screenshots/network-info.png)
+
 ## Author
 
 Kim Källström
