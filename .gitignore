@@ -1,0 +1,27 @@
+# Generated reports
+data.txt
+errors.txt
+reports/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Vim temporary files
+*.swp
+*.swo
+*~
+
+# Sensitive information
+.env
+secrets/
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
