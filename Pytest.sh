@@ -39,20 +39,17 @@ sudo -V | grep "Sudo ver"
 echo ""
 echo "--- Hardware Information ---"
 
-echo "CPU:"
-lscpu | grep "Model name"
-
-echo "Architecture:"
+lscpu | grep "^Model name:"
 lscpu | grep "^Architecture:"
-
-echo "Number of CPUs:"
 lscpu | grep "^CPU(s):"
 
-echo "Memory:"
-free -h | grep "Mem:"
+echo ""
+echo "RAM:"
+free -h | grep "^Mem:"
 
+echo ""
 echo "Disk space:"
-df -h | grep "^/dev/"
+df -h /
 
 # Network information
 echo ""
