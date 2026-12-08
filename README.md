@@ -32,24 +32,24 @@ commands and cybersecurity automation.
 Make the script executable:
 
 ```bash
-chmod +x script.sh
+chmod +x Pytest.sh
 ```
 
 Run the script:
 
 ```bash
-./script.sh
+./Pytest.sh
 ```
 
 Save the output to a text file:
 
 ```bash
-./script.sh > data.txt
+./Pytest.sh > data.txt
 ```
 
 ## Project Structure
 
-- `script.sh` - Main Bash script
+- `Pytest.sh` - Main Bash script
 - `README.md` - Project documentation
 
 ## Learning Objectives
