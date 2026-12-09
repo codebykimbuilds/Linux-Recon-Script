@@ -18,14 +18,12 @@ commands and cybersecurity automation.
 - CPU and memory information
 - Disk space usage
 - Network connectivity
-- DNS and domain information
 
 ## Requirements
 
 - Linux
 - Bash
 - Standard Linux command-line tools
-- dig and whois
 
 ## Usage
 
