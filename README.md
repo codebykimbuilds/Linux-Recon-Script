@@ -79,7 +79,7 @@ execution of the RECON script in a Kali Linux VM.
 
 ### User and System Information
 
-![User and System Information](screenshots/user-system-info.png)
+![User and System Information](screenshots/system.png)
 
 ### Hardware Information
 
