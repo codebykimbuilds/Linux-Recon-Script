@@ -77,17 +77,20 @@ and authorized lab environments only.
 The following screenshots demonstrate a successful
 execution of the RECON script in a Kali Linux VM.
 
-### User and System Information
+### System Information
 
 ![User and System Information](screenshots/System.png)
 
+### User Information
+![User Information](screenshots/User.png)
+
 ### Hardware Information
 
-![Hardware Information](screenshots/hardware-info.png)
+![Hardware Information](screenshots/Hardware.png)
 
 ### Network Information
 
-![Network Information](screenshots/network-info.png)
+![Network Information](screenshots/Network.png)
 
 ## Author
 
