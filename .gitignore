@@ -1,6 +1,5 @@
 # Generated reports
-data.txt
-errors.txt
+*.txt
 reports/
 
 # Log files
